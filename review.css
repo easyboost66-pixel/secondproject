@@ -1,0 +1,32 @@
+p{
+    color: red;
+}
+h1{
+    color: blue;
+}
+img {    
+    width: auto;  /* Set specific width */
+    height: auto;  /* Maintain aspect ratio */
+}
+ol {
+    background-color: brown;
+}
+ul {
+    background-color: brown;
+}
+body {
+    background-color: lightblue;  /* Change to any color you want */
+}
+body {
+    body {
+    background-image: url('Only\ image/professional background');  /* Replace with your image path */
+    background-size: cover;  /* Cover the entire background */
+    background-repeat: no-repeat;  /* Do not repeat the image */
+    background-attachment: fixed;  /* Keep the background fixed during scrolling */
+    background-position: center;  /* Center the image */
+}
+
+
+
+
+}
